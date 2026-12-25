@@ -1,0 +1,16 @@
+[workspace]
+members = ["crates/niceime-core", "src-tauri"]
+resolver = "2"
+
+[workspace.package]
+version = "1.0.5"
+edition = "2021"
+license = "MIT"
+authors = ["NiceIME Contributors"]
+
+[profile.release]
+panic = "abort"
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true

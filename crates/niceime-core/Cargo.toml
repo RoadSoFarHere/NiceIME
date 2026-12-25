@@ -1,0 +1,16 @@
+[package]
+name = "niceime-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "NiceIME core: Rime full-pinyin schema generation, deployment, skins and input-engine switching"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml_ng = "0.10"
+thiserror = "2"
+libc = "0.2"
+
+[dev-dependencies]
+tempfile = "3"

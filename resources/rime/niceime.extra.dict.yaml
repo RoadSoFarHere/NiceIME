@@ -1,0 +1,216 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# NiceIME 补充词库
+# 在朙月拼音（luna_pinyin）词库之上补充现代互联网、职场、生活常用词。
+# 格式：词<Tab>拼音（音节以空格分隔）<Tab>权重
+
+---
+name: niceime.extra
+version: "1.0.0"
+sort: by_weight
+...
+
+# ---------------- 输入法 · 桌面 ----------------
+输入法	shu ru fa	320000
+拼音输入法	pin yin shu ru fa	180000
+全拼	quan pin	260000
+全拼输入法	quan pin shu ru fa	190000
+中文输入法	zhong wen shu ru fa	120000
+输入法皮肤	shu ru fa pi fu	160000
+输入法引擎	shu ru fa yin qing	150000
+输入法设置	shu ru fa she zhi	140000
+一键部署	yi jian bu shu	200000
+一键切换	yi jian qie huan	160000
+模糊音	mo hu yin	170000
+模糊拼音	mo hu pin yin	150000
+联想输入	lian xiang shu ru	170000
+联想词	lian xiang ci	140000
+智能联想	zhi neng lian xiang	150000
+候选词	hou xuan ci	150000
+候选项	hou xuan xiang	130000
+候选栏	hou xuan lan	120000
+词库	ci ku	220000
+用户词库	yong hu ci ku	150000
+自学习	zi xue xi	130000
+皮肤	pi fu	180000
+皮肤设置	pi fu she zhi	180000
+主题	zhu ti	210000
+深色模式	shen se mo shi	140000
+浅色模式	qian se mo shi	110000
+系统引擎	xi tong yin qing	130000
+输入法框架	shu ru fa kuang jia	120000
+部署	bu shu	200000
+桌面环境	zhuo mian huan jing	120000
+开源软件	kai yuan ruan jian	160000
+开源社区	kai yuan she qu	110000
+中州韵	zhong zhou yun	150000
+
+# ---------------- 计算机 · 互联网 ----------------
+互联网	hu lian wang	260000
+人工智能	ren gong zhi neng	260000
+大语言模型	da yu yan mo xing	180000
+机器学习	ji qi xue xi	180000
+深度学习	shen du xue xi	160000
+算法	ji suan fa	200000
+代码	dai ma	230000
+程序员	cheng xu yuan	170000
+开发者	kai fa zhe	190000
+开源项目	kai yuan xiang mu	150000
+代码审查	dai ma shen cha	110000
+数据库	shu ju ku	190000
+服务器	fu wu qi	230000
+云计算	yun ji suan	160000
+网络安全	wang luo an quan	170000
+数据安全	shu ju an quan	150000
+操作系统	cao zuo xi tong	180000
+桌面系统	zhuo mian xi tong	100000
+命令行	ming ling xing	140000
+终端	zhong duan	180000
+浏览器	liu lan qi	150000
+应用程序	ying yong cheng xu	130000
+软件工程	ruan jian gong cheng	140000
+版本控制	ban ben kong zhi	110000
+持续集成	chi xu ji cheng	100000
+自动化测试	zi dong hua ce shi	120000
+测试通过	ce shi tong guo	120000
+用户体验	yong hu ti yan	170000
+界面设计	jie mian she zhi	130000
+交互设计	jiao hu she zhi	110000
+产品经理	chan pin jing li	130000
+项目管理	xiang mu guan li	130000
+敏捷开发	min jie kai fa	100000
+需求分析	xu qiu fen xi	100000
+二维码	er wei ma	130000
+二维码支付	er wei ma zhi fu	90
+
+# ---------------- 手机 · 应用 ----------------
+智能手机	zhi neng shou ji	170000
+手机号码	shou ji hao ma	160000
+微信	wei xin	330000
+朋友圈	peng you quan	210000
+公众号	gong zhong hao	170000
+视频号	shi pin hao	140000
+支付宝	zhi fu bao	280000
+淘宝	tao bao	260000
+京东	jing dong	230000
+拼多多	pin duo duo	150000
+小红书	xiao hong shu	200000
+抖音	dou yin	210000
+快手	kuai shou	150000
+哔哩哔哩	bi li bi li	160000
+知乎	zhi hu	200000
+微博	wei bo	220000
+百度	bai du	230000
+高德地图	gao de di tu	100000
+外卖	wai mai	170000
+快递	kuai di	220000
+网购	wang gou	150000
+直播间	zhi bo jian	130000
+短视频	duan shi pin	140000
+表情包	biao qing bao	120000
+聊天记录	liao tian ji lu	120000
+语音消息	yu yin xiao xi	100000
+视频通话	shi pin tong hua	120000
+
+# ---------------- 工作 · 学习 ----------------
+会议室	hui yi shi	160000
+项目进度	xiang mu jin du	120000
+工作汇报	gong zuo hui bao	130000
+周报	zhou bao	170000
+日报	ri bao	150000
+演示文稿	yan shi wen gao	100000
+电子表格	dian zi biao ge	100000
+文档	wen dang	220000
+需求评审	xu qiu ping shen	110000
+上线时间	shang xian shi jian	130000
+加班	jia ban	200000
+下班	xia ban	240000
+上班	shang ban	240000
+通勤	tong qin	130000
+面试	mian shi	220000
+简历	jian li	200000
+入职	ru zhi	170000
+离职	li zhi	180000
+年终总结	nian zhong zong jie	120000
+升职加薪	sheng zhi jia xin	110000
+团队合作	tuan dui he zuo	130000
+沟通	gou tong	200000
+协同办公	xie tong ban gong	100000
+远程办公	yuan cheng ban gong	110000
+在线会议	zai xian hui yi	120000
+学习计划	xue xi ji hua	120000
+考研	kao yan	170000
+考试	kao shi	230000
+成绩单	cheng ji dan	120000
+毕业论文	bi ye lun wen	120000
+图书馆	tu shu guan	160000
+奖学金	jiang xue jin	130000
+
+# ---------------- 生活 · 饮食 ----------------
+今天天气	jin tian tian qi	150000
+天气预报	tian qi yu bao	160000
+空气质量	kong qi zhi liang	110000
+周末愉快	zhou mo yu kuai	120000
+生日快乐	sheng ri kuai le	170000
+新年快乐	xin nian kuai le	190000
+恭喜发财	gong xi fa cai	150000
+万事如意	wan shi ru yi	150000
+心想事成	xin xiang shi cheng	130000
+身体健康	shen ti jian kang	160000
+工作顺利	gong zuo shun li	140000
+合作愉快	he zuo yu kuai	130000
+辛苦了	xin ku le	180000
+谢谢你	xie xie ni	200000
+不客气	bu ke qi	190000
+没问题	mei wen ti	220000
+有意思	you yi si	170000
+太好了	tai hao le	210000
+早上好	zao shang hao	190000
+晚上好	wan shang hao	170000
+晚安	wan an	220000
+好久不见	hao jiu bu jian	130000
+最近怎么样	zui jin zen me yang	120000
+咖啡	ka fei	250000
+奶茶	nai cha	190000
+火锅	huo guo	200000
+螺蛳粉	luo si fen	120000
+麻辣烫	ma la tang	130000
+小笼包	xiao long bao	120000
+早餐	zao can	190000
+午餐	wu can	200000
+晚餐	wan can	190000
+夜宵	ye xiao	160000
+做饭	zuo fan	190000
+点外卖	dian wai mai	140000
+餐厅	can ting	200000
+菜单	cai dan	190000
+好吃	hao chi	260000
+好好吃	hao hao chi	150000
+
+# ---------------- 出行 · 购物 ----------------
+高铁	gao tie	190000
+动车	dong che	160000
+地铁	di tie	220000
+公交车	gong jiao che	160000
+出租车	chu zu che	170000
+网约车	wang yue che	130000
+共享单车	gong xiang dan che	120000
+机票	ji piao	190000
+酒店	jiu dian	210000
+民宿	min su	150000
+旅行	lv xing	220000
+旅游	lv you	230000
+攻略	gong lue	210000
+打卡	da ka	180000
+周末去哪儿	zhou mo qu na er	90
+购物车	gou wu che	150000
+优惠券	you hui quan	150000
+包邮	bao you	140000
+退款	tui kuan	170000
+订单	ding dan	210000
+物流	wu liu	150000
+会员	hui yuan	180000
+积分	ji fen	170000
+余额	yu e	150000
+转账	zhuan zhang	170000

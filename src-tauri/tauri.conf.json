@@ -1,0 +1,54 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "NiceIME",
+  "version": "1.0.5",
+  "identifier": "im.niceime.app",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "NiceIME · 中文全拼输入法",
+        "width": 1200,
+        "height": 780,
+        "minWidth": 1080,
+        "minHeight": 700,
+        "center": true,
+        "resizable": true,
+        "decorations": false,
+        "transparent": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["deb", "rpm"],
+    "category": "Utility",
+    "shortDescription": "基于 Rime 的中文全拼输入法配置中心",
+    "longDescription": "NiceIME 是基于 fcitx Rime 引擎的中文全拼输入法配置中心：一键部署 Rime 运行依赖，配置模糊音、联想输入与输入法皮肤，并在 Fcitx 5、IBus、Fcitx 4 之间一键切换系统输入法引擎。兼容 Debian 系与 RedHat 系桌面系统。",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "linux": {
+      "deb": {
+        "section": "utils"
+      },
+      "rpm": {
+        "epoch": 0,
+        "release": "1"
+      }
+    }
+  }
+}
