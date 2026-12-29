@@ -53,22 +53,6 @@
   <img src="docs/themes/showcase.png" alt="NiceIME 12 套候选窗主题总览" width="100%" />
 </p>
 
-| 浅色 · 晨雾 | 深色 · 松烟 | 浅色 · 蔗黄 |
-| --- | --- | --- |
-| <img src="docs/themes/chenwu.png" alt="晨雾主题" width="100%" /><br/>**晨雾** · 米白纸感 · 柿红点睛 | <img src="docs/themes/songyan.png" alt="松烟主题" width="100%" /><br/>**松烟** · 深墨绿底 · 暖金高亮 | <img src="docs/themes/zhehuang.png" alt="蔗黄主题" width="100%" /><br/>**蔗黄** · 暖蔗糖色 · 琥珀高亮 |
-
-| 浅色 · 青瓷 | 浅色 · 樱霞 | 深色 · 墨灰 |
-| --- | --- | --- |
-| <img src="docs/themes/qingci.png" alt="青瓷主题" width="100%" /><br/>**青瓷** · 雨过天青 · 温润如玉 | <img src="docs/themes/yingxia.png" alt="樱霞主题" width="100%" /><br/>**樱霞** · 浅樱粉调 · 温柔酒红 | <img src="docs/themes/mohui.png" alt="墨灰主题" width="100%" /><br/>**墨灰** · 极简黑白 · 纸墨分明 |
-
-| 浅色 · 月白 | 深色 · 黛蓝 | 深色 · 绛檀 |
-| --- | --- | --- |
-| <img src="docs/themes/yuebai.png" alt="月白主题" width="100%" /><br/>**月白** · macOS 通透风 · 晴空蓝高亮 | <img src="docs/themes/dailan.png" alt="黛蓝主题" width="100%" /><br/>**黛蓝** · 深邃黛蓝 · 香槟金高亮 | <img src="docs/themes/jiangtan.png" alt="绛檀主题" width="100%" /><br/>**绛檀** · 暗绛檀木 · 暖绯高亮 |
-
-| 浅色 · 霜华 | 深色 · 玄金 | 浅色 · 茶白 |
-| --- | --- | --- |
-| <img src="docs/themes/shuanghua.png" alt="霜华主题" width="100%" /><br/>**霜华** · 冷调霜紫 · 藤萝高亮 | <img src="docs/themes/xuanjin.png" alt="玄金主题" width="100%" /><br/>**玄金** · 玄黑鎏金 · 沉静奢华 | <img src="docs/themes/chabai.png" alt="茶白主题" width="100%" /><br/>**茶白** · 温润奶咖 · 焦糖点睛 |
-
 > 主题切换、候选框圆角（0–8 px）、候选框阴影、候选字体与字号（10–28 px）、横排 / 竖排与行内预编辑均可在「皮肤外观」页调整并实时预览；预览图由 `scripts/gen-theme-previews.py` 直接解析 [skin.rs](crates/niceime-core/src/skin.rs) 的配色生成。
 
 ---

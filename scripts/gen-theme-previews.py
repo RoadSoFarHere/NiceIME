@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
-"""Render README theme previews from the Rust theme presets.
+"""Render the README theme showcase from the Rust theme presets.
 
 Parses `crates/niceime-core/src/skin.rs` (single source of truth) and draws a
-candidate-window mockup for every theme, plus a 3x4 showcase sheet:
+3x4 showcase sheet with one candidate-window mockup per theme:
 
-    docs/themes/<id>.png   one image per theme
-    docs/themes/showcase.png  all 12 themes on one sheet
+    docs/themes/showcase.png
 
 Requires Pillow and Noto Sans CJK fonts (`fonts-noto-cjk`).
 """
@@ -255,12 +254,7 @@ def draw_showcase(themes: list[dict], previews: dict[str, Image.Image]) -> Image
 def main() -> None:
     themes = parse_themes()
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    previews = {}
-    for theme in themes:
-        img = draw_theme(theme)
-        previews[theme["id"]] = img
-        img.save(OUT_DIR / f"{theme['id']}.png", optimize=True)
-        print(f"wrote docs/themes/{theme['id']}.png")
+    previews = {theme["id"]: draw_theme(theme) for theme in themes}
     showcase = draw_showcase(themes, previews)
     showcase.save(OUT_DIR / "showcase.png", optimize=True)
     print("wrote docs/themes/showcase.png")
