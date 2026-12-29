@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19" />
 </p>
 
-![NiceIME 状态概览](docs/screenshots/overview.png)
+![NiceIME 青瓷主题界面](docs/screenshots/skins/04-qingci.png)
 
 **NiceIME** 是一个基于 **Tauri 2 + Rust** 构建的中文全拼输入法配置中心，底层直接使用 **fcitx Rime 引擎**（Fcitx 5 Rime / IBus Rime / Fcitx 4 Rime）。它把原本需要手工编辑 YAML、安装系统软件包、切换输入法框架的流程整合进一个图形界面：
 
