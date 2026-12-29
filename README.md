@@ -2,7 +2,7 @@
   <img src="src-tauri/icons/128x128.png" width="96" height="96" alt="NiceIME 图标" />
   <h1>NiceIME</h1>
   <p><strong>把中文输入，安放得恰到好处。</strong></p>
-  <p>基于 Rime 引擎的 Linux 中文全拼输入法配置中心<br/>Tauri 2 · Rust · React 19 · TypeScript</p>
+  <p>基于 Rime 引擎的 Linux 中文全拼输入法配置中心<br/>12 套新中式候选窗主题 · 模糊音 · Lua 联想 · 一键部署 · 多引擎切换<br/>Tauri 2 · Rust · React 19 · TypeScript</p>
 </div>
 
 <p align="center">
@@ -18,12 +18,12 @@
 
 **NiceIME** 是一个基于 **Tauri 2 + Rust** 构建的中文全拼输入法配置中心，底层直接使用 **fcitx Rime 引擎**（Fcitx 5 Rime / IBus Rime / Fcitx 4 Rime）。它把原本需要手工编辑 YAML、安装系统软件包、切换输入法框架的流程整合进一个图形界面：
 
+- **12 套新中式与高级感候选窗皮肤**：晨雾、松烟、蔗黄、青瓷、樱霞、墨灰、月白、黛蓝、绛檀、霜华、玄金、茶白，支持深浅主题跟随、字号、圆角、阴影与行内预编辑，换肤即时热重载；
 - 一键部署 Rime 运行依赖并显示六阶段进度与实时日志；
 - 配置 9 组模糊音、Lua 联想输入、词库与输入行为，改完自动编译生效；
-- 12 套新中式与高级感候选窗主题，支持字号、圆角、阴影与行内预编辑，换肤即时热重载；
 - 在 Fcitx 5、IBus、Fcitx 4 之间一键切换并管理默认引擎；
 - 个性化应用界面皮肤、页面提示与系统托盘图标；
-- 一键干净卸载，自动恢复 NiceIME 改动过的原有配置。
+- 一键干净卸载，自动恢复 NiceIME 改动过的原有配置，可选移除部署时安装的依赖包。
 
 > 仓库内所有配置统一使用 `niceime` 命名空间（`~/.config/niceime`、`niceime_pinyin` 方案、`niceime-*` 主题），不会修改或依赖其它输入法配置。已有的引擎配置、`.xinputrc`、`classicui.conf`、`profile` 均采用**保留式合并**，并在首次修改前备份为 `*.niceime.bak`。
 
@@ -42,6 +42,34 @@
 | 个性化 | 应用界面皮肤可跟随候选窗主题或单独固定（12 套配色）；页面底部提示可统一开关；托盘图标可在「框架默认」与「NiceIME 徽标」之间切换（覆盖 `fcitx-rime` / `ibus-rime` 图标） |
 | 干净卸载 | 「无情卸载」只删除 `niceime` 命名空间与 NiceIME 写过的文件：清除 Rime 方案 / 词库 / Lua 脚本 / 编译产物、`niceime-*` 主题、自启动项、环境变量与配置；有备份的原有文件先恢复再删除；可选移除部署时安装的依赖包 |
 | 发行版兼容 | Debian / Ubuntu / Linux Mint / Deepin / Kali 等 Debian 系；Fedora / RHEL / CentOS / Rocky / AlmaLinux / Oracle Linux 等 RedHat 系；不依赖特定桌面环境，GNOME / KDE / Xfce / Wayland / X11 均可运行 |
+
+---
+
+## 🎨 皮肤主题
+
+输入法候选窗是 NiceIME 最用心打磨的部分：内置 **12 套**新中式与高级感主题（7 套浅色 + 5 套深色），同一套配色同时驱动 Fcitx 5 `theme.conf`、IBus 样式提示与应用内实时预览；切换主题、字号、圆角或阴影后经 DBus 热重载，候选窗即刻换装。
+
+<p align="center">
+  <img src="docs/themes/showcase.png" alt="NiceIME 12 套候选窗主题总览" width="100%" />
+</p>
+
+| 浅色 · 晨雾 | 深色 · 松烟 | 浅色 · 蔗黄 |
+| --- | --- | --- |
+| <img src="docs/themes/chenwu.png" alt="晨雾主题" width="100%" /><br/>**晨雾** · 米白纸感 · 柿红点睛 | <img src="docs/themes/songyan.png" alt="松烟主题" width="100%" /><br/>**松烟** · 深墨绿底 · 暖金高亮 | <img src="docs/themes/zhehuang.png" alt="蔗黄主题" width="100%" /><br/>**蔗黄** · 暖蔗糖色 · 琥珀高亮 |
+
+| 浅色 · 青瓷 | 浅色 · 樱霞 | 深色 · 墨灰 |
+| --- | --- | --- |
+| <img src="docs/themes/qingci.png" alt="青瓷主题" width="100%" /><br/>**青瓷** · 雨过天青 · 温润如玉 | <img src="docs/themes/yingxia.png" alt="樱霞主题" width="100%" /><br/>**樱霞** · 浅樱粉调 · 温柔酒红 | <img src="docs/themes/mohui.png" alt="墨灰主题" width="100%" /><br/>**墨灰** · 极简黑白 · 纸墨分明 |
+
+| 浅色 · 月白 | 深色 · 黛蓝 | 深色 · 绛檀 |
+| --- | --- | --- |
+| <img src="docs/themes/yuebai.png" alt="月白主题" width="100%" /><br/>**月白** · macOS 通透风 · 晴空蓝高亮 | <img src="docs/themes/dailan.png" alt="黛蓝主题" width="100%" /><br/>**黛蓝** · 深邃黛蓝 · 香槟金高亮 | <img src="docs/themes/jiangtan.png" alt="绛檀主题" width="100%" /><br/>**绛檀** · 暗绛檀木 · 暖绯高亮 |
+
+| 浅色 · 霜华 | 深色 · 玄金 | 浅色 · 茶白 |
+| --- | --- | --- |
+| <img src="docs/themes/shuanghua.png" alt="霜华主题" width="100%" /><br/>**霜华** · 冷调霜紫 · 藤萝高亮 | <img src="docs/themes/xuanjin.png" alt="玄金主题" width="100%" /><br/>**玄金** · 玄黑鎏金 · 沉静奢华 | <img src="docs/themes/chabai.png" alt="茶白主题" width="100%" /><br/>**茶白** · 温润奶咖 · 焦糖点睛 |
+
+> 主题切换、候选框圆角（0–8 px）、候选框阴影、候选字体与字号（10–28 px）、横排 / 竖排与行内预编辑均可在「皮肤外观」页调整并实时预览；预览图由 `scripts/gen-theme-previews.py` 直接解析 [skin.rs](crates/niceime-core/src/skin.rs) 的配色生成。
 
 ---
 
@@ -140,7 +168,7 @@ npm run tauri:build         # 同时生成 .deb 与 .rpm（需要本机有 rpmbu
 
 ### 4. 皮肤外观
 
-从 12 套主题（晨雾、松烟、蔗黄、青瓷、樱霞、墨灰、月白、黛蓝、绛檀、霜华、玄金、茶白）中选择主主题与深色主题，支持：
+从 12 套主题（晨雾、松烟、蔗黄、青瓷、樱霞、墨灰、月白、黛蓝、绛檀、霜华、玄金、茶白，预览见上文「皮肤主题」）中选择主主题与深色主题，支持：
 
 - **跟随系统深浅色**，或固定使用指定主题；
 - 候选窗 **横排 / 竖排**、**行内预编辑**与预编辑样式（候选内高亮 / 随候选显示）；
@@ -250,8 +278,8 @@ NiceIME/
 │   ├── lib/                    # api(Tauri/mock)、mock 后端、任务状态机、模糊音、应用主题、UI 偏好
 │   └── styles/                 # 新中式编辑台样式（无渐变、支持 reduced-motion）
 ├── resources/rime/             # Lua 联想脚本、联想词表、扩展词典
-├── scripts/                    # install-deps.sh、gen-assoc.mjs、gen-icons.py
-└── docs/screenshots/           # README 界面截图
+├── scripts/                    # install-deps.sh、gen-assoc.mjs、gen-icons.py、gen-theme-previews.py
+└── docs/                       # README 界面截图（screenshots/）与皮肤主题预览（themes/）
 ```
 
 ### 后端命令与事件
